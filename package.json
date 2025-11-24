@@ -1,8 +1,8 @@
 {
-  "name": "todos",
+  "name": "@iflow-mcp/mcp-database-server",
   "version": "0.1.0",
   "description": "ToDo List using Fireproof",
-  "private": true,
+
   "type": "module",
   "bin": {
     "todos": "./build/index.js"
